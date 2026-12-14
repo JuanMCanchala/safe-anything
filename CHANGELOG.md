@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Code: `code.debug-enabled` now also reports the Werkzeug debugger turned on with
+  `run_simple(..., use_debugger=True)` or `DebuggedApplication(app, evalex=True)` (#584 by @Moaz-Khur).
 - Code: `code.xss-raw-html` now has a Razor entry: `Html.Raw(...)` with anything but a string literal
   in `.cshtml` and `.razor` views (#573 by @Moaz-Khur).
 - Code: `code.jwt-none` now has a Rust entry: jsonwebtoken's `insecure_disable_signature_validation()`
