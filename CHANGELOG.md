@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Code: `code.xss-raw-html` now has a Razor entry: `Html.Raw(...)` with anything but a string literal
+  in `.cshtml` and `.razor` views (#573 by @Moaz-Khur).
 - Code: `code.jwt-none` now has a Rust entry: jsonwebtoken's `insecure_disable_signature_validation()`
   and `dangerous_insecure_decode` (#575 by @Moaz-Khur).
 - Code: `code.ssrf` now also reports a PHP request value set as cURL's `CURLOPT_URL`, through
