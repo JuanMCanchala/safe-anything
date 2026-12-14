@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Code: `code.weak-cipher` now also reports crypto-js `CryptoJS.DES`, `CryptoJS.TripleDES`,
+  `CryptoJS.RC4` and `CryptoJS.mode.ECB` (#588 by @Moaz-Khur).
 - Code: `code.unsafe-deserialization` now also reports `pandas.read_pickle`, `joblib.load`, and
   `numpy.load` with `allow_pickle=True`, which all read pickle data (#578 by @Moaz-Khur).
 - Code: `code.unsafe-deserialization` now also reports Ruby's `Psych.load` and `Psych.unsafe_load`,
