@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Code: `code.weak-hash` now also reports Java's Apache Commons Codec `DigestUtils.md5`, `md5Hex`,
+  `sha1` and `sha1Hex`, and Guava's `Hashing.md5()` and `Hashing.sha1()` (#567 by @Moaz-Khur).
 - Code: `code.insecure-random` now also reports a secret-like name set from Python's
   `random.randbytes(...)`, which uses the same predictable generator as `random.choice` (#576 by @Moaz-Khur).
 - Mobile: `mobile.android-cleartext` now also reads Expo's `app.json`, `app.config.js` and
