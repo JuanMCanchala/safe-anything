@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Code: `code.unsafe-deserialization` now also reports Ruby's `Psych.load` and `Psych.unsafe_load`,
+  the same calls as `YAML.load` and `YAML.unsafe_load` (#571 by @Moaz-Khur).
 - Code: `code.unsafe-deserialization` now also reports C#'s `SoapFormatter`, `LosFormatter` and
   `ObjectStateFormatter`, like `BinaryFormatter` (#569 by @Moaz-Khur).
 - Code: `code.weak-hash` now also reports Java's Apache Commons Codec `DigestUtils.md5`, `md5Hex`,
