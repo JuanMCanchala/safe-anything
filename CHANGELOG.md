@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Code: `code.jwt-none` now has a Rust entry: jsonwebtoken's `insecure_disable_signature_validation()`
+  and `dangerous_insecure_decode` (#575 by @Moaz-Khur).
 - Code: `code.ssrf` now also reports a PHP request value set as cURL's `CURLOPT_URL`, through
   `curl_setopt` or `curl_setopt_array` (#572 by @Moaz-Khur).
 - Code: `code.sql-grant-all` now also reports SQL Server logins added to the `sysadmin` server
