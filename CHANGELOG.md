@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Mobile: `mobile.world-readable` now also reports `File.setReadable`, `setWritable` and
+  `setExecutable` called with `(true, false)` in Java and Kotlin, which open a file to every app;
+  the one-argument forms and `ownerOnly` true stay quiet (#599).
 - MCP: `initialize` answers with a protocol version the server supports (`2025-06-18`,
   `2025-03-26` or `2024-11-05`) instead of echoing back whatever the client sent; an unknown
   or missing version gets `2025-06-18` (#492 by @anhnt256).
