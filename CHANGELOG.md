@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Code: `code.open-redirect` now also reports Fastify's `reply.redirect(request.query...)` and Koa's
+  `ctx.redirect(ctx.query...)` / `ctx.request.query` / `ctx.request.body` (#581 by @Moaz-Khur).
 - Code: `code.unsafe-deserialization` now also reports Jackson's `enableDefaultTyping()` and
   `LaissezFaireSubTypeValidator.instance`, which let the JSON pick any class (#570 by @Moaz-Khur).
 - Code: `code.debug-enabled` now also reports the Werkzeug debugger turned on with
