@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Mobile: `mobile.world-readable` now also reports `File.setReadable`, `setWritable` and
+  `setExecutable` called with `(true, false)` in Java and Kotlin, which open a file to every app;
+  the one-argument forms and `ownerOnly` true stay quiet (#599 by @JuanMCanchala).
 - Code: `code.command-injection` now also reports `os.system`, `os.popen`, `subprocess.getoutput`,
   `subprocess.getstatusoutput` and `asyncio.create_subprocess_shell` when the command is a string
   literal followed by `.format(...)` with input in it (#586 by @jay23606).
