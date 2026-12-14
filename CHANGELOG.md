@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Code: `code.unsafe-deserialization` now also reports C#'s `SoapFormatter`, `LosFormatter` and
+  `ObjectStateFormatter`, like `BinaryFormatter` (#569 by @Moaz-Khur).
 - Code: `code.weak-hash` now also reports Java's Apache Commons Codec `DigestUtils.md5`, `md5Hex`,
   `sha1` and `sha1Hex`, and Guava's `Hashing.md5()` and `Hashing.sha1()` (#567 by @Moaz-Khur).
 - Code: `code.insecure-random` now also reports a secret-like name set from Python's
