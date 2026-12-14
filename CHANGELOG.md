@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Code: `code.unsafe-deserialization` now also reports `pandas.read_pickle`, `joblib.load`, and
+  `numpy.load` with `allow_pickle=True`, which all read pickle data (#578 by @Moaz-Khur).
 - Code: `code.unsafe-deserialization` now also reports Ruby's `Psych.load` and `Psych.unsafe_load`,
   the same calls as `YAML.load` and `YAML.unsafe_load` (#571 by @Moaz-Khur).
 - Code: `code.unsafe-deserialization` now also reports C#'s `SoapFormatter`, `LosFormatter` and
