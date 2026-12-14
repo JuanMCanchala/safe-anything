@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Code: `code.insecure-random` now also reports a secret-like name set from Python's
+  `random.randbytes(...)`, which uses the same predictable generator as `random.choice` (#576 by @Moaz-Khur).
 - Mobile: `mobile.android-cleartext` now also reads Expo's `app.json`, `app.config.js` and
   `app.config.ts`, and reports `usesCleartextTraffic` (quoted key or not) set to `true`, as the
   `expo-build-properties` plugin writes it into the manifest. `false` stays quiet (#600 by @kanalia7355).
