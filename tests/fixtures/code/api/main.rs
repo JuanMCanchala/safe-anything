@@ -20,3 +20,10 @@ let unchecked = jsonwebtoken::dangerous_insecure_decode::<Claims>(token);
 let checked = decode::<Claims>(token, &key, &Validation::new(Algorithm::HS256));
 let rows = diesel::sql_query(format!("SELECT id FROM users WHERE name = '{}'", name));
 let fixed = diesel::sql_query("SELECT id FROM users WHERE name = $1").bind::<Text, _>(name);
+let out = Command::new("sh")
+    .arg("-c")
+    .arg(&user_cmd)
+    .output();
+let deploy = Command::new("sh")
+    .arg("deploy.sh")
+    .output();
