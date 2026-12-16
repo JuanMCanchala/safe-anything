@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Code: `code.unsafe-deserialization` now also reports Kotlin's `ObjectInputStream(input)`, written
+  without `new`, and the fully qualified `java.io.ObjectInputStream(...)` (#563 by @Moaz-Khur).
 - Agent: `agent.sensitive-file-access` now also reports Windows home paths: `%USERPROFILE%\`,
   `$env:USERPROFILE\` and `~\` followed by a known credential file, with `\` between folders
   (`%USERPROFILE%\.aws\credentials`, `~\.docker\config.json`) (#596 by @Moaz-Khur).
