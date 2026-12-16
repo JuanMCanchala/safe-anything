@@ -22,6 +22,8 @@
   and `dangerous_insecure_decode` (#575 by @Moaz-Khur).
 - Code: `code.ssrf` now also reports a PHP request value set as cURL's `CURLOPT_URL`, through
   `curl_setopt` or `curl_setopt_array` (#572 by @Moaz-Khur).
+- Code: `code.unsafe-deserialization` no longer reports `yaml.load(stream, yaml.SafeLoader)` (or
+  `CSafeLoader`) when the safe loader is passed by position (#574 by @Moaz-Khur).
 - Code: `code.weak-cipher` now has a Ruby entry: `OpenSSL::Cipher.new` with a DES, RC2, RC4 or Blowfish
   cipher, or an ECB mode (#568 by @Moaz-Khur).
 - Agent: Cursor commands (`.cursor/commands/`) and Windsurf workflows (`.windsurf/workflows/`) are now
