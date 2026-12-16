@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Agent: `agent.sensitive-file-access` now also reports Windows home paths: `%USERPROFILE%\`,
+  `$env:USERPROFILE\` and `~\` followed by a known credential file, with `\` between folders
+  (`%USERPROFILE%\.aws\credentials`, `~\.docker\config.json`) (#596 by @Moaz-Khur).
 - Code: `code.weak-hash` now also reports pycryptodome's `MD5.new(...)` / `SHA1.new(...)` and
   crypto-js's `CryptoJS.MD5(...)` / `CryptoJS.SHA1(...)` (#579 by @Moaz-Khur).
 - Code: `code.open-redirect` now also reports Fastify's `reply.redirect(request.query...)` and Koa's
